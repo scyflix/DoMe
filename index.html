@@ -3,28 +3,42 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ToDo App</title>
-<link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://loghue.com/css/base.css">
+        <link rel="stylesheet" href="https://loghue.com/css/component.css">
+                <link rel="stylesheet" href="https://loghue.com/css/dashboard.css">
+
+
+    <title>ToDo | LogHue</title>
 </head>
 <body>
-    <h1>ToDo App</h1>
     <main>
+        <h1>To-Do</h1>
         <section id="container">
-            <button type="button" id="deleteTasks">Delete Tasks</button>
+            <button type="button" id="deleteTasks">Delete All Tasks</button>
             <div class="inputContainer">
-                <input placeholder="Write your tasks here" type="text" name="taskInput" id="taskInput">
-                <button type="button" id="createTask">Create</button>
+                <input class="inputField" placeholder="Write your tasks here" type="text" name="taskInput" id="taskInput">
+                <button type="button" class="btn actionBtn" id="createTask"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+     stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 5v14" />
+  <path d="M5 12h14" />
+</svg>
+</button>
             </div>
 
             <div id="createdTasks">
               <p class="placeholder">Tasks will show here</p>
             </div>
 
-            <div id="completedTasks">
+            <div id="completed">
+                <h2 style="text-align: center;">Completed Tasks</h2>
+<div id="completedTasks">
 
+</div>
             </div>
         </section>
+        
     </main>
-    <script src="main.js"></script>
+    <script type="module" src="main.js" defer></script>
 </body>
 </html>

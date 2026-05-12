@@ -14,73 +14,48 @@
         }
         #container {
             width: 90%;
-            max-width: 400px;
+            max-width: 800px;
             margin: 40px auto 0;
             padding: 20px 10px;
-            background: rgb(32, 31, 31);
+            background: rgb(15, 15, 15);
             border-radius: 10px;
-            box-shadow: inset 0 0 15px #e6e4e4;
+            box-shadow: 0 0 15px #2c2c2c;
             overflow-y: auto;
             max-height: 80vh;
             overflow-x: hidden;
         }
-        #deleteTasks {
-            color: red;
-            padding: 3px 10px;
-            background: #e6e4e4;
-            font-weight: 600;
-            border-radius: 5px;
-            border: none;
-            outline: none;
-            transition: all 0.5s ease;
-        }
-        #deleteTasks:hover {
-            background-color: red;
-            color: #e6e4e4;
-        }
+       
         .inputContainer {
-            animation: expand 2s linear;
             display: block;
             display: flex;
             justify-content: center;
             align-items: center;
-            background-color: #2d2d2d;
-            margin: 10px;
-            border-radius: 20px;
+            margin: 10px 10px 30px;
+            corner-shape: round;
+            padding: 0;
+            border-radius: var(--radius);
         }
-        @keyframes expand {
-            from {
-                width: 0;
-            }
-            to {
-                width: 95%;
-            }
-        }
+        
         #taskInput {
             width: 100%;
             padding: 8px ;
-            border: none;
+            font-size: 1.1rem;
             outline: none;
-            color: white;
             background-color: transparent;
+            border-color: var(--border);
         }
         #createTask {
+            max-width: fit-content;
             border: none;
             border-left: 1px solid ;
             outline: none;
             padding: 8px 10px;
-            background-color: #474747;
-            color: beige;
             font-weight: 600;
             font-size: 1rem;
-            border-top-right-radius: 20px;
-            border-bottom-right-radius: 20px;
-                        transition: all 0.5s ease;
+            border: none;
+            transition: all 0.5s ease;
+        }
 
-        }
-        #createTask:hover {
-            opacity: 0.8;
-        }
         #createTask:active {
             opacity: 0.5;
         }
@@ -103,3 +78,42 @@
         h1 {
             text-align: center;
         }
+        .deleteBtn {
+            background: #555;
+            border-radius: 50%;
+border: none;
+margin-left: 10px;
+        }
+        .icon-bin {
+  width: 27px;
+  height: 27px;
+  fill: #ffffff;
+  stroke: #000000;
+  stroke-width: 2;
+  transition: fill 0.2s, transform 0.2s;
+}
+
+.icon-bin:hover {
+  fill: #e53935;
+  transform: translateY(-2px);
+}
+.taskLabelContainer label {
+    margin-right: var(--space-sm);
+}
+.taskLabelContainer {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: space-between;
+    background-color: #000000;
+    border-radius: var(--radius);
+    padding: var(--space-md) var(--space-sm);
+}
+#completedTasks {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+    opacity: 0.5;
+    text-decoration: line-through;
+}
