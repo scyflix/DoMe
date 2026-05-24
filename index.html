@@ -3,6 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--SCYBUD UI-->
+    <link rel="stylesheet" href="https://scybud.github.io/scybud-ui/css/variables.css">
+        <link rel="stylesheet" href="https://scybud.github.io/scybud-ui/css/typography.css">
+
+    <!--APP SPECIFIC CSS-->
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://loghue.com/css/base.css">
         <link rel="stylesheet" href="https://loghue.com/css/component.css">
@@ -15,7 +21,7 @@
     <main>
         <h1>To-Do</h1>
         <section id="container">
-            <button type="button" id="deleteTasks">Delete All Tasks</button>
+            <button type="button" id="deleteTasks" class="text-bold">Delete All Tasks</button>
             <div class="inputContainer">
                 <input class="inputField" placeholder="Write your tasks here" type="text" name="taskInput" id="taskInput">
                 <button type="button" class="btn actionBtn" id="createTask"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
